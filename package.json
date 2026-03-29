@@ -9,7 +9,7 @@
   "author": "Naveen Kumar",
   "license": "ISC",
   "devDependencies": {
-    "browser-sync": "^2.24.4",
+    "browser-sync": "^2.29.3",
     "gulp": "^3.9.1",
     "gulp-cssnano": "^2.1.2",
     "gulp-data": "^1.2.1",
